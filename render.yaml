@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: luci-bot
+    env: docker
+    plan: starter
+    dockerfilePath: Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: AIRTABLE_API_KEY
+        sync: false
+      - key: AIRTABLE_BASE_ID
+        sync: false
+      - key: EVERSEND_API_KEY
+        sync: false
+      - key: ADMIN_USER_IDS
+        sync: false
+      - key: BUSINESS_HOURS
+        sync: false
